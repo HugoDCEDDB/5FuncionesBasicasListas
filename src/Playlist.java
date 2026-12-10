@@ -34,7 +34,6 @@ public class Playlist {
         return total;
     }
 
-
     public int contarCancionesDeArtista(String artista) {
         int contador = 0;
         for (Cancion c : canciones) {
@@ -43,7 +42,6 @@ public class Playlist {
             }
         }
         return contador;
-
     }
 
     public Cancion buscarPorTitulo(String titulo) {
@@ -55,5 +53,30 @@ public class Playlist {
         return null;
     }
 
+    public Cancion cancionMasLarga() {
+        Cancion masLarga = null;
+        for (Cancion c : canciones) {
+            if (masLarga == null || c.getDuracion() > masLarga.getDuracion()) {
+                masLarga = c;
+            }
+        }
+        return masLarga;
+    }
 
+    public boolean eliminarCancion(String titulo) {
+        Cancion c = buscarPorTitulo(titulo);
+        if (c != null) {
+            canciones.remove(c);
+            return true;
+        }
+        return false;
+    }
+
+    public void mostrarCancionesDeArtista(String artista) {
+        for (Cancion c : canciones) {
+            if (c.getArtista().equals(artista)) {
+                System.out.println("- " + c.getTitulo());
+            }
+        }
+    }
 }
