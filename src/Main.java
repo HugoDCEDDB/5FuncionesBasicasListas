@@ -1,4 +1,12 @@
+/**
+ * Clase principal que ejecuta las pruebas de la lista de reproducción.
+ */
 public class Main {
+    /**
+     * Inicia la aplicación y prueba los métodos de Playlist y Cancion.
+     *
+     * @param args argumentos de la línea de comandos
+     */
     public static void main(String[] args) {
         Cancion c1 = new Cancion("Bohemian Rhapsody", "Queen", 354);
         Cancion c2 = new Cancion("Thunderstruck", "AC/DC", 292);
