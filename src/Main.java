@@ -46,5 +46,8 @@ public class Main {
         rock.mostrarPlaylist();
 
         rock.mostrarCancionesDeArtista("Queen");
+
+        System.out.println("Duracion media: " + rock.calcularDuracionMedia());
+
     }
 }
